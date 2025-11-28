@@ -46,19 +46,26 @@
     </ul>
     <h2 id="example-configuration">Example Configuration</h2>
     <pre><code class="language-json">{
-"Ip": "0.0.0.0",
-"MaxConnections": 100,
-"PasswordMinLength": 10,
-"RequireSpecialChars": true,
-"MaxFailedLoginAttempts": 3,
-"LockoutDurationMinutes": 15,
-"JwtExpiryHours": 12,
-"RefreshTokenDays": 30,
-"MaxRequestSizeMB": 200,
-"EnableCompression": true,
-"CacheExpiryMinutes": 30,
-"ConnectionPoolSize": 20,
-"PluginsDirectory": "plugins"
+"DebugMode": false,
+  "PanelDomain": "5.57.34.86:11002",
+  "Ip": "0.0.0.0",
+  "MaxConnections": 50,
+  "DashboardPasswordHash": "12345678",
+  "PasswordMinLength": 8,
+  "RequireSpecialChars": true,
+  "MaxFailedLoginAttempts": 5,
+  "LockoutDurationMinutes": 30,
+  "JwtExpiryHours": 24,
+  "RefreshTokenDays": 7,
+  "MaxRequestSizeMB": 100,
+  "EnableCompression": true,
+  "CacheExpiryMinutes": 15,
+  "ConnectionPoolSize": 10,
+  "email_host": "your-smtp-service-provider-like-smtp.gmail.com",
+  "email_port": 587,
+  "email_username": "your-smtp-service-username",
+  "email_password": "your-smtp-service-password",
+  "email_useSsl": true
 }</code></pre>
     <h2 id="environment-variables">Environment Variables</h2>
     <p>You can use environment variables to override configuration settings:</p>
