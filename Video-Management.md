@@ -116,19 +116,6 @@ fetch(videoUrl, {
   -H "Authorization: Bearer &lt;your-jwt-token&gt;"</code></pre>
     <h2 id="video-thumbnails">Video Thumbnails</h2>
     <p>UltimateServer automatically generates thumbnails for uploaded videos. Thumbnails are stored in the <code>data/videos/thumbnails/</code> directory and are accessible via the <code>/videos/thumbnails/{filename}</code> endpoint.</p>
-    <h2 id="configuration-options">Configuration Options</h2>
-    <p>You can configure video management settings in the <code>config.json</code> file:</p>
-    <pre><code class="language-json">{
-  "VideoSettings": {
-    "MaxFileSizeMB": 500,
-    "AllowedFormats": ["mp4", "webm", "ogg", "avi", "mov", "mkv"],
-    "ThumbnailWidth": 320,
-    "ThumbnailHeight": 240,
-    "ThumbnailQuality": 80,
-    "EnableStreaming": true,
-    "StreamingChunkSize": 1048576
-  }
-}</code></pre>
     <h2 id="performance-considerations">Performance Considerations</h2>
     <h3 id="storage">Storage</h3>
     <ul>
