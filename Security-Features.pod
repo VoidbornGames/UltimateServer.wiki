@@ -20,7 +20,7 @@
     <h3 id="cors-support">CORS Support</h3>
     <p>Cross-Origin Resource Sharing (CORS) headers are properly configured to control which domains can access the server's API. This prevents malicious websites from making unauthorized requests to your server on behalf of your users.</p>
     <h3 id="ssltls-configuration">SSL/TLS Configuration</h3>
-    <p>While the server runs on HTTP by default, it is designed to be easily placed behind a reverse proxy (like Nginx) that handles SSL/TLS encryption. This allows you to secure all communication with the dashboard and API using HTTPS, protecting data in transit from eavesdropping. See the <a href="Configuration.html">Configuration Guide</a> for an example.</p>
+    <p>While the server runs on HTTP by default, it is designed to be easily placed behind a reverse proxy (like Nginx) that handles SSL/TLS encryption. This allows you to secure all communication with the dashboard and API using HTTPS, protecting data in transit from eavesdropping. See the <a href="Configuration">Configuration Guide</a> for an example.</p>
     <h2 id="best-practices-for-users">Best Practices for Users</h2>
     <p>To maximize the security of your UltimateServer instance:</p>
     <ul>
