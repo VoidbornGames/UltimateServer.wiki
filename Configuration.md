@@ -47,7 +47,7 @@
     <h2 id="example-configuration">Example Configuration</h2>
     <pre><code class="language-json">{
   "DebugMode": false,
-  "PanelDomain": "5.57.34.86:11002",
+  "PanelDomain": "panel.example.com",
   "Ip": "0.0.0.0",
   "MaxConnections": 50,
   "DashboardPasswordHash": "12345678",
