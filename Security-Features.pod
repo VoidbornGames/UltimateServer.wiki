@@ -1,0 +1,32 @@
+<h1 id="security-features">Security Features</h1>
+    <p>Security is a top priority in the design of UltimateServer. This document outlines the built-in features that help protect your server, data, and users.</p>
+    <h2 id="-authentication--authorization">🔒 Authentication & Authorization</h2>
+    <h3 id="advanced-password-hashing">Advanced Password Hashing</h3>
+    <p>User passwords are never stored in plain text. They are securely hashed using the PBKDF2 algorithm, which applies a computationally intensive process with a unique salt for each user. This makes it extremely difficult for attackers to reverse-engineer passwords even if they gain access to the database.</p>
+    <h3 id="jwt--refresh-tokens">JWT & Refresh Tokens</h3>
+    <p>The server uses a stateless authentication mechanism with JSON Web Tokens (JWT). Access tokens have a short lifespan (e.g., 24 hours), minimizing the risk if one is compromised. Long-lived refresh tokens are used to obtain new access tokens, allowing users to stay logged in securely without frequently re-entering their credentials.</p>
+    <h3 id="account-lockout-policy">Account Lockout Policy</h3>
+    <p>To protect against brute-force attacks, the server automatically locks user accounts after a configurable number of failed login attempts. The account remains locked for a specified duration, preventing automated scripts from repeatedly guessing passwords.</p>
+    <h3 id="role-based-access-control-rbac">Role-Based Access Control (RBAC)</h3>
+    <p>UltimateServer includes a framework for role-based access control, allowing you to assign different permissions to different user roles (e.g., 'admin', 'moderator', 'user'). This ensures that users can only access the features and data appropriate for their role.</p>
+    <h2 id="-input--data-protection">🛡️ Input & Data Protection</h2>
+    <h3 id="comprehensive-input-validation">Comprehensive Input Validation</h3>
+    <p>All user-provided data is rigorously validated on the server side. This is a critical defense against common injection attacks like SQL Injection and Cross-Site Scripting (XSS), ensuring that malicious data cannot be executed or interpreted by the system.</p>
+    <h3 id="file-access-control">File Access Control</h3>
+    <p>Sensitive files, such as uploaded videos, are not publicly accessible. All requests to these resources are protected by authentication checks. The server verifies that the user has a valid JWT token before serving the file, preventing unauthorized access.</p>
+    <h3 id="strong-password-policies">Strong Password Policies</h3>
+    <p>The server can enforce strong password policies, requiring a minimum length and a mix of character types (uppercase, lowercase, numbers, special characters). This helps users create more secure passwords that are resistant to guessing and cracking attempts.</p>
+    <h2 id="-secure-communication">🔐 Secure Communication</h2>
+    <h3 id="cors-support">CORS Support</h3>
+    <p>Cross-Origin Resource Sharing (CORS) headers are properly configured to control which domains can access the server's API. This prevents malicious websites from making unauthorized requests to your server on behalf of your users.</p>
+    <h3 id="ssltls-configuration">SSL/TLS Configuration</h3>
+    <p>While the server runs on HTTP by default, it is designed to be easily placed behind a reverse proxy (like Nginx) that handles SSL/TLS encryption. This allows you to secure all communication with the dashboard and API using HTTPS, protecting data in transit from eavesdropping. See the <a href="Configuration.html">Configuration Guide</a> for an example.</p>
+    <h2 id="best-practices-for-users">Best Practices for Users</h2>
+    <p>To maximize the security of your UltimateServer instance:</p>
+    <ul>
+        <li><strong>Change Default Credentials</strong>: Immediately change the default <code>admin</code> password after first login.</li>
+        <li><strong>Keep Updated</strong>: Regularly update to the latest version of UltimateServer to get the latest security patches.</li>
+        <li><strong>Use a Firewall</strong>: Configure a firewall to only allow necessary traffic on the required ports (11001, 11002, 11003).</li>
+        <li><strong>Use HTTPS in Production</strong>: Always use a reverse proxy with SSL/TLS to secure your dashboard in a production environment.</li>
+        <li><strong>Principle of Least Privilege</strong>: Create user accounts with the minimum permissions necessary for their tasks.</li>
+    </ul>
