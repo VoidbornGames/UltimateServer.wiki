@@ -123,8 +123,7 @@ server {
     <h2 id="next-steps">Next Steps</h2>
     <p>After configuring your server:</p>
     <ul>
-        <li><a href="Plugin-Development-Tutorial">Create custom plugins</a></li>
-        <li><a href="Video-Management">Set up video management</a></li>
+        <li><a href="Plugin-Development">Create custom plugins</a></li>
         <li><a href="Voice-Chat">Configure voice chat</a></li>
-        <li><a href="API-Reference">Review the API documentation</a></li>
+        <li><a href="API-Endpoints">Review the API documentation</a></li>
     </ul>
