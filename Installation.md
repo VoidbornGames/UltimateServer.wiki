@@ -1,29 +1,18 @@
 # Installation Guide
 
-This guide will walk you through installing UltimateServer on your system.
+## Supported Operating Systems
+- Ubuntu 22.04
+- Ubuntu 24.04
 
-## System Requirements
-
-- Operating System: Ubuntu 22.04 or Ubuntu 24.04
+## Prerequisites
 - .NET 8.0 SDK or Runtime
 - PHP 8.3
 - Nginx
-- Docker (optional, but recommended)
+- Linux or Docker-compatible environment
+- Ports open for connections (default: `11001` for server, `11002` for web dashboard)
+- Port open for UDP connections (default: `11003` for voice chat)
 
-## Prerequisites
-
-Before installing UltimateServer, ensure you have the following:
-
-- Sufficient disk space for server files and any media content
-- Open ports for connections (default: 11001 for server, 11002 for web dashboard)
-- Open UDP port for voice chat (default: 11003)
-- Appropriate permissions to install software
-
-## Installation Steps
-
-### Method 1: Automated Installation Script
-
-The easiest way to install UltimateServer is using the automated installation script:
-
+## Quick Installation
+Run the automated install script:
 ```bash
 bash <(curl -s https://raw.githubusercontent.com/VoidbornGames/Ultimate_C_Sharp_Server/main/install.sh)
