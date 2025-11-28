@@ -41,7 +41,7 @@ dotnet Server.dll 11001 11002 11003 11004
 ## Docker Installation
 ```bash
 docker build -t ultimateserver .
-docker run -p 11001:11001 -p 11002:11002 -p 11003:11003/udp ultimateserver
+docker run -p 11001:11001 -p 11002:11002 -p 11003:11003/udp -p 11002:11004 ultimateserver
 
 ```
 ## Verification
