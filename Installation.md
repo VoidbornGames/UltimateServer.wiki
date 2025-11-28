@@ -112,8 +112,8 @@ sudo ufw allow 11004</code></pre>
     <h2 id="next-steps">Next Steps</h2>
     <p>After installation, consider:</p>
     <ul>
-        <li><a href="Configuration.html">Configuring your server</a></li>
-        <li><a href="Plugin-Development-Tutorial.html">Creating custom plugins</a></li>
-        <li><a href="Video-Management.html">Setting up video management</a></li>
-        <li><a href="Voice-Chat.html">Configuring voice chat</a></li>
+        <li><a href="Configuration">Configuring your server</a></li>
+        <li><a href="Plugin-Development-Tutorial">Creating custom plugins</a></li>
+        <li><a href="Video-Management">Setting up video management</a></li>
+        <li><a href="Voice-Chat">Configuring voice chat</a></li>
     </ul>
