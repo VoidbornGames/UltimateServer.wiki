@@ -67,13 +67,6 @@
   "email_password": "your-smtp-service-password",
   "email_useSsl": true
 }</code></pre>
-    <h2 id="environment-variables">Environment Variables</h2>
-    <p>You can use environment variables to override configuration settings:</p>
-    <ul>
-        <li><code>ULTIMATESERVER_IP</code>: Override the IP address</li>
-        <li><code>ULTIMATESERVER_MAX_CONNECTIONS</code>: Override the maximum connections</li>
-        <li><code>ULTIMATESERVER_PLUGINS_DIR</code>: Override the plugins directory</li>
-    </ul>
     <h2 id="command-line-arguments">Command Line Arguments</h2>
     <p>You can specify ports using command line arguments:</p>
     <pre><code class="language-bash">dotnet Server.dll &lt;Server_Port&gt; &lt;Dashboard_Port&gt; &lt;Voicechat_Port&gt; &lt;SFTP_Port&gt;</code></pre>
