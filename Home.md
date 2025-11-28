@@ -4,7 +4,7 @@ Welcome to the UltimateServer wiki! This is the central hub for all documentatio
 
 ## What is UltimateServer?
 
-UltimateServer is [brief description of what the server does]. It's designed to [main purpose/benefits].
+UltimateServer is a powerful, multi-purpose C# server built with a modern, service-oriented architecture. Features real-time dashboard, robust user management, a dynamic plugin system, secure video streaming, Single Click Site Creation, and real-time voice chat capabilities. It's designed for game servers, monitoring systems, and real-time applications.
 
 ## Quick Start
 
