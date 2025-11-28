@@ -8,22 +8,22 @@ A powerful, multi-purpose **C# server** built with a modern, service-oriented ar
 
 ![Dashboard Screenshot](https://voidgames.ir/archive/usshot.png)
 
-## 🚀 Quick Start
+## Quick Start
 - [Installation Guide](Installation)
 - [Running the Server](Running-the-Server)
 - [Getting Started](Getting-Started)
 
-## 📚 Documentation
+## Documentation
 - [Features](Features)
 - [Plugin Development](Plugin-Development)
 - [API Reference](API-Endpoints)
 - [Configuration](Configuration)
 - [Voice Chat](Voice-Chat)
 
-## 🛠️ Development
+## Development
 - [Contributing Guidelines](Contributing)
 - [Troubleshooting](Troubleshooting)
 
-## ❓ Support
+## Support
 - [FAQ](FAQ)
 - [Security Features](Security-Features)
