@@ -36,17 +36,6 @@
 </ul>
 
 <h2>Basic Usage</h2>
-<h3>Creating Users</h3>
-<p>Use the registration API or implement user creation in your application:</p>
-<pre><code class="language-bash">curl -X POST http://localhost:11002/api/register \
-  -H "Content-Type: application/json" \
-  -d '{
-    "username": "newuser",
-    "email": "user@example.com",
-    "password": "StrongPassword123!",
-    "role": "player"
-  }'</code></pre>
-
 <h3>Server Commands</h3>
 <p>The server supports several built-in TCP commands:</p>
 <ul>
