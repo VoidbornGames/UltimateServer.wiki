@@ -18,15 +18,15 @@
         
         <dt>How can I change the default ports?</dt>
         <dd>You can specify custom ports when you run the server from the command line:
-            <pre><code class="language-bash">dotnet Server.dll &lt;Server_Port&gt; &lt;Dashboard_Port&gt; &lt;Voicechat_Port&gt;</code></pre>
-            For example: <code>dotnet Server.dll 12001 12002 12003</code>
+            <pre><code class="language-bash">dotnet Server.dll &lt;Server_Port&gt; &lt;Dashboard_Port&gt; &lt;Voicechat_Port&gt; &lt;SFTP_Port&gt;</code></pre>
+            For example: <code>dotnet Server.dll 12001 12002 12003 11004</code>
         </dd>
         
         <dt>Is Docker supported?</dt>
         <dd>Yes, Docker is the recommended installation method. It simplifies setup and ensures a consistent environment. See the <a href="Installation.html">Installation Guide</a> for detailed Docker instructions.</dd>
         
         <dt>How do I install a plugin?</dt>
-        <dd>Installing a plugin is simple. Just copy the compiled plugin <code>.dll</code> file into the <code>plugins</code> directory in your UltimateServer installation folder. The server will automatically detect and load it without needing a restart. For a full tutorial on creating plugins, see the <a href="Plugin-Development-Tutorial.html">Plugin Development Tutorial</a>.</dd>
+        <dd>Just go to the UltimateServer dashboard <code>https://your-vps-ip:11002/</code> then in plugins tab click on the <code>Browse Files</code> and choose the compiled plugin <code>.dll</code> file. server will automatically detect and load it without restarting, see the <a href="Plugin-Development-Tutorial.html">Plugin Development Tutorial</a>.</dd>
         
         <dt>My server is running slowly. What can I do?</dt>
         <dd>First, check the real-time system monitoring in the dashboard to identify any bottlenecks (e.g., high CPU or memory usage). You can also try adjusting performance settings in your <code>config.json</code>, such as increasing the <code>ConnectionPoolSize</code> or enabling caching if it's not already on.</dd>
