@@ -11,6 +11,7 @@
 - Linux or Docker-compatible environment
 - Ports open for connections (default: `11001` for server, `11002` for web dashboard)
 - Port open for UDP connections (default: `11003` for voice chat)
+- Port open for SFTP connections (default: `11004` for SFTP)
 
 ## Quick Installation
 Run the automated install script:
