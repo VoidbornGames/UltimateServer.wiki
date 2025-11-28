@@ -8,11 +8,10 @@ UltimateServer is a powerful, multi-purpose C# server built with a modern, servi
 
 ## Quick Start
 
-[Link to installation guide]
+- [Installation Guide](Installation)
 
 ## Documentation
 
-- [Installation Guide](Installation)
 - [Configuration](Configuration)
 - [API Reference](API-Reference)
 - [Plugins/Extensions](Plugins)
