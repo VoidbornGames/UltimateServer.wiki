@@ -78,7 +78,7 @@ Hello from My Awesome Plugin! I have been loaded.
     context.Logger.Log("Plugin loaded!");
     
     // Access configuration
-    var config = context.Configuration;
+    var authSystem = context.ServiceProvider.GetRequiredService<AuthenticationService>();;
     
     // Register custom commands or events
     await Task.CompletedTask;
