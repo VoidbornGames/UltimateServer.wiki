@@ -10,8 +10,9 @@
         <dd>By default, UltimateServer uses three ports:
             <ul>
                 <li><strong>11001 (TCP)</strong>: For the main server API and TCP connections.</li>
-                <li><strong>11002 (TCP)</strong>: For the web dashboard.</li>
+                <li><strong>11002 (TCP/UDP)</strong>: For the web dashboard.</li>
                 <li><strong>11003 (UDP)</strong>: For the real-time voice chat feature.</li>
+                <li><strong>11003 (TCP/UDP)</strong>: For the SFTP dashboard.</li>
             </ul>
         </dd>
         
