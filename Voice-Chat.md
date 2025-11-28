@@ -12,7 +12,7 @@
     </ul>
     <h2 id="configuration">Configuration</h2>
     <p>The voice chat server is configured using the following command-line argument:</p>
-    <pre><code class="language-bash">dotnet Server.dll &lt;Server_Port&gt; &lt;Dashboard_Port&gt; &lt;Voicechat_Port&gt;</code></pre>
+    <pre><code class="language-bash">dotnet Server.dll &lt;Server_Port&gt; &lt;Dashboard_Port&gt; &lt;Voicechat_Port&gt; &lt;SFTP_Port&gt;</code></pre>
     <p>By default, the voice chat server runs on port 11003.</p>
     <h2 id="using-the-voice-client">Using the Voice Client</h2>
     <p>A sample C# client application is provided to connect to the voice server. You can run multiple instances of this client to simulate a conversation.</p>
