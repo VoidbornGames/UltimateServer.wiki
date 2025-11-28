@@ -69,9 +69,9 @@
     </ul>
     <h2 id="command-line-arguments">Command Line Arguments</h2>
     <p>You can specify ports using command line arguments:</p>
-    <pre><code class="language-bash">dotnet Server.dll &lt;Server_Port&gt; &lt;Dashboard_Port&gt; &lt;Voicechat_Port&gt;</code></pre>
+    <pre><code class="language-bash">dotnet Server.dll &lt;Server_Port&gt; &lt;Dashboard_Port&gt; &lt;Voicechat_Port&gt; &lt;SFTP_Port&gt;</code></pre>
     <p>Example with custom ports:</p>
-    <pre><code class="language-bash">dotnet Server.dll 12001 12002 12003</code></pre>
+    <pre><code class="language-bash">dotnet Server.dll 12001 12002 12003 11004</code></pre>
     <h2 id="nginx-configuration">Nginx Configuration</h2>
     <p>For production deployments, it's recommended to use Nginx as a reverse proxy:</p>
     <pre><code class="language-nginx">server {
