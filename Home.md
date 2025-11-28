@@ -13,12 +13,12 @@ UltimateServer is [brief description of what the server does]. It's designed to 
 ## Documentation
 
 - [Installation Guide](Installation)
-- [Configuration](Configuration.md)
-- [API Reference](API-Reference.md)
-- [Plugins/Extensions](Plugins.md)
-- [Troubleshooting](Troubleshooting.md)
+- [Configuration](Configuration)
+- [API Reference](API-Reference)
+- [Plugins/Extensions](Plugins)
+- [Troubleshooting](Troubleshooting)
 
 ## Community
 
-- [Contributing Guidelines](Contributing.md)
+- [Contributing Guidelines](Contributing)
 - [Issues](https://github.com/VoidbornGames/UltimateServer/issues)
