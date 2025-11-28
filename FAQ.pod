@@ -1,0 +1,41 @@
+<h1 id="frequently-asked-questions-faq">Frequently Asked Questions (FAQ)</h1>
+    <dl>
+        <dt>What are the default login credentials for the dashboard?</dt>
+        <dd>The default username is <code>admin</code> and the default password is <code>admin123</code>. It is highly recommended to change these immediately after your first login.</dd>
+        
+        <dt>Which operating systems are supported?</dt>
+        <dd>UltimateServer is officially supported on <strong>Ubuntu 22.04</strong> and <strong>Ubuntu 24.04</strong>. It may work on other Linux distributions, but they are not officially tested.</dd>
+        
+        <dt>What ports does UltimateServer use by default?</dt>
+        <dd>By default, UltimateServer uses three ports:
+            <ul>
+                <li><strong>11001 (TCP)</strong>: For the main server API and TCP connections.</li>
+                <li><strong>11002 (TCP)</strong>: For the web dashboard.</li>
+                <li><strong>11003 (UDP)</strong>: For the real-time voice chat feature.</li>
+            </ul>
+        </dd>
+        
+        <dt>How can I change the default ports?</dt>
+        <dd>You can specify custom ports when you run the server from the command line:
+            <pre><code class="language-bash">dotnet Server.dll &lt;Server_Port&gt; &lt;Dashboard_Port&gt; &lt;Voicechat_Port&gt;</code></pre>
+            For example: <code>dotnet Server.dll 12001 12002 12003</code>
+        </dd>
+        
+        <dt>Is Docker supported?</dt>
+        <dd>Yes, Docker is the recommended installation method. It simplifies setup and ensures a consistent environment. See the <a href="Installation.html">Installation Guide</a> for detailed Docker instructions.</dd>
+        
+        <dt>How do I install a plugin?</dt>
+        <dd>Installing a plugin is simple. Just copy the compiled plugin <code>.dll</code> file into the <code>plugins</code> directory in your UltimateServer installation folder. The server will automatically detect and load it without needing a restart. For a full tutorial on creating plugins, see the <a href="Plugin-Development-Tutorial.html">Plugin Development Tutorial</a>.</dd>
+        
+        <dt>My server is running slowly. What can I do?</dt>
+        <dd>First, check the real-time system monitoring in the dashboard to identify any bottlenecks (e.g., high CPU or memory usage). You can also try adjusting performance settings in your <code>config.json</code>, such as increasing the <code>ConnectionPoolSize</code> or enabling caching if it's not already on.</dd>
+        
+        <dt>Can I secure the dashboard with HTTPS?</dt>
+        <dd>Yes. While the server itself doesn't handle HTTPS directly, it is designed to work behind a reverse proxy like Nginx or Apache. You can configure your reverse proxy to handle SSL/TLS termination and forward requests to UltimateServer. See the <a href="Configuration.html">Configuration Guide</a> for an Nginx example.</dd>
+        
+        <dt>Where are the log files stored?</dt>
+        <dd>Log files are stored in the <code>logs/</code> directory. The server automatically rotates and compresses logs upon restart. You can also view logs in real-time through the web dashboard.</dd>
+        
+        <dt>What video formats are supported for upload and streaming?</dt>
+        <dd>UltimateServer supports a wide range of video formats, including MP4, WebM, OGG, AVI, MOV, and MKV.</dd>
+    </dl>
