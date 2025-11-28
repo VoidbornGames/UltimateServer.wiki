@@ -12,7 +12,7 @@ UltimateServer is [brief description of what the server does]. It's designed to 
 
 ## Documentation
 
-- [Installation Guide](Installation.md)
+- [Installation Guide](Installation)
 - [Configuration](Configuration.md)
 - [API Reference](API-Reference.md)
 - [Plugins/Extensions](Plugins.md)
