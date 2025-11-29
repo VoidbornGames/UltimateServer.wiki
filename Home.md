@@ -13,6 +13,7 @@
 - [API Reference](API-Endpoints)
 - [Configuration](Configuration)
 - [Voice Chat](Voice-Chat)
+- [MiniDB](MiniDB)
 
 ## Development
 - [Contributing Guidelines](Contributing)
