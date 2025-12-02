@@ -80,27 +80,6 @@ sudo ufw allow 11003/udp
 sudo ufw allow 11004</code></pre>
         </li>
     </ol>
-    <h2 id="docker-installation-recommended">Docker Installation (Recommended)</h2>
-    <p>For users who prefer containerized deployments:</p>
-    <ol>
-        <li>Build the Docker image:
-            <pre><code class="language-bash">docker build -t ultimateserver .</code></pre>
-        </li>
-        <li>Run the container:
-            <pre><code class="language-bash">docker run -p 11001:11001 -p 11002:11002 -p 11003:11003/udp ultimateserver</code></pre>
-        </li>
-        <li>For persistent data storage:
-            <pre><code class="language-bash">docker run -d \
-  -p 11001:11001 \
-  -p 11002:11002 \
-  -p 11003:11003/udp \
-  -v /path/to/your/data:/app/data \
-  -v /path/to/your/logs:/app/logs \
-  -v /path/to/your/plugins:/app/plugins \
-  --name ultimateserver \
-  ultimateserver</code></pre>
-        </li>
-    </ol>
     <h2 id="verification">Verification</h2>
     <p>Once the server is running, you can verify it's working correctly by:</p>
     <ol>
