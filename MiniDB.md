@@ -98,7 +98,7 @@ Retrieve data by specifying both the key and the expected type:
 </p>
 
 <pre><code class="language-csharp">
-User? admin = await MiniDB.GetDataAsync<User>("admin-username");
+User? admin = await MiniDB.GetDataAsync&lt;User&gt;("admin-username");
 
 if (admin != null)
 Console.WriteLine($"Loaded admin: {admin.Username}");
