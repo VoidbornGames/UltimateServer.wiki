@@ -20,7 +20,7 @@
     <h2 id="installation-steps">Installation Steps</h2>
     <h3 id="method-1-automated-installation-script">Method 1: Automated Installation Script</h3>
     <p>The easiest way to install UltimateServer is using the automated installation script:</p>
-    <pre><code class="language-bash">bash &lt;(curl -s https://raw.githubusercontent.com/VoidbornGames/Ultimate_C_Sharp_Server/main/install.sh)</code></pre>
+    <pre><code class="language-bash">bash &lt;(curl -s https://raw.githubusercontent.com/VoidbornGames/UltimateServer/main/install.sh)</code></pre>
     <p>This script will:</p>
     <ol>
         <li>Install all required dependencies</li>
@@ -32,8 +32,8 @@
     <p>If you prefer to install manually:</p>
     <ol>
         <li>Clone the repository:
-            <pre><code class="language-bash">git clone https://github.com/VoidbornGames/Ultimate_C_Sharp_Server.git
-cd Ultimate_C_Sharp_Server</code></pre>
+            <pre><code class="language-bash">git clone https://github.com/VoidbornGames/UltimateServer.git
+cd UltimateServer</code></pre>
         </li>
         <li>Install .NET 8.0:
             <pre><code class="language-bash"># For Ubuntu 22.04/24.04
