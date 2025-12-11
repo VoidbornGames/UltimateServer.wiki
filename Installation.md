@@ -20,7 +20,7 @@
     <h2 id="installation-steps">Installation Steps</h2>
     <h3 id="method-1-automated-installation-script">Method 1: Automated Installation Script</h3>
     <p>The easiest way to install UltimateServer is using the automated installation script:</p>
-    <pre><code class="language-bash">bash &lt;(curl -s https://raw.githubusercontent.com/VoidbornGames/UltimateServer/main/install.sh)</code></pre>
+    <pre><code class="language-bash">bash &lt;(curl -s https://raw.githubusercontent.com/VoidbornGames/UltimateServer/refs/heads/main/%E2%80%8Einstall.sh%E2%80%8E)</code></pre>
     <p>This script will:</p>
     <ol>
         <li>Install all required dependencies</li>
