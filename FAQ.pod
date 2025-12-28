@@ -26,7 +26,7 @@
         <dd>Yes, Docker is the recommended installation method. It simplifies setup and ensures a consistent environment. See the <a href="Installation">Installation Guide</a> for detailed Docker instructions.</dd>
         
         <dt>How do I install a plugin?</dt>
-        <dd>Just go to the UltimateServer dashboard <code>https://your-vps-ip:11002/</code> then in plugins tab click on the <code>Browse Files</code> and choose the compiled plugin <code>.dll</code> file. server will automatically detect and load it without restarting, see the <a href="Plugin-Development-Tutorial">Plugin Development Tutorial</a>.</dd>
+        <dd>Just go to the UltimateServer dashboard <code>https://your-vps-ip:11002/</code> then in plugins tab click on the <code>Browse Files</code> and choose the compiled plugin <code>.dll</code> file. server will automatically detect and load it without restarting, see the <a href="Plugin-Development">Plugin Development Tutorial</a>.</dd>
         
         <dt>My server is running slowly. What can I do?</dt>
         <dd>First, check the real-time system monitoring in the dashboard to identify any bottlenecks (e.g., high CPU or memory usage). You can also try adjusting performance settings in your <code>config.json</code>, such as increasing the <code>ConnectionPoolSize</code> or enabling caching if it's not already on.</dd>
