@@ -1,6 +1,6 @@
 # UltimateServer
 
-![UltimateServer Logo](https://voidgames.ir/archive/Ultimate%20Server%20Logo.png)
+![UltimateServer Logo](https://github.com/VoidbornGames/UltimateServer/blob/main/Ultimate%20Server%20Logo.png)
 
 ## Quick Start
 - [Installation Guide](Installation)
