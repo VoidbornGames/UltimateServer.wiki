@@ -5,9 +5,9 @@
     <h2 id="basic-configuration">Basic Configuration</h2>
     <h3 id="server-settings">Server Settings</h3>
     <pre><code class="language-json">{
-"Ip": "0.0.0.0",
-"MaxConnections": 50,
-"PluginsDirectory": "plugins"
+    "Ip": "0.0.0.0",
+    "MaxConnections": 50,
+    "PluginsDirectory": "plugins"
 }</code></pre>
     <ul>
         <li><code>Ip</code>: Server IP address to bind to (default: "0.0.0.0")</li>
@@ -16,12 +16,12 @@
     </ul>
     <h3 id="security-settings">Security Settings</h3>
     <pre><code class="language-json">{
-"PasswordMinLength": 8,
-"RequireSpecialChars": true,
-"MaxFailedLoginAttempts": 5,
-"LockoutDurationMinutes": 30,
-"JwtExpiryHours": 24,
-"RefreshTokenDays": 7
+    "PasswordMinLength": 8,
+    "RequireSpecialChars": true,
+    "MaxFailedLoginAttempts": 5,
+    "LockoutDurationMinutes": 30,
+    "JwtExpiryHours": 24,
+    "RefreshTokenDays": 7
 }</code></pre>
     <ul>
         <li><code>PasswordMinLength</code>: Minimum required length for user passwords</li>
@@ -33,10 +33,10 @@
     </ul>
     <h3 id="performance-settings">Performance Settings</h3>
     <pre><code class="language-json">{
-"MaxRequestSizeMB": 100,
-"EnableCompression": true,
-"CacheExpiryMinutes": 15,
-"ConnectionPoolSize": 10
+    "MaxRequestSizeMB": 100,
+    "EnableCompression": true,
+    "CacheExpiryMinutes": 15,
+    "ConnectionPoolSize": 10
 }</code></pre>
     <ul>
         <li><code>MaxRequestSizeMB</code>: Maximum size of HTTP requests in MB</li>
