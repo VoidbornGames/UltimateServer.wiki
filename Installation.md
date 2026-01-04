@@ -3,10 +3,8 @@
     <h2 id="system-requirements">System Requirements</h2>
     <ul>
         <li>Operating System: Ubuntu 22.04 or Ubuntu 24.04</li>
-        <li>.NET 8.0 SDK or Runtime</li>
         <li>PHP 8.3</li>
         <li>Nginx</li>
-        <li>Docker (optional, but recommended)</li>
     </ul>
     <h2 id="prerequisites">Prerequisites</h2>
     <p>Before installing UltimateServer, ensure you have the following:</p>
@@ -15,10 +13,9 @@
         <li>Open ports for connections (default: 11001 for server, 11002 for web dashboard)</li>
         <li>Open UDP port for voice chat (default: 11003)</li>
         <li>Open port for SFTP (default: 11004)</li>
-        <li>Appropriate permissions to install software</li>
     </ul>
     <h2 id="installation-steps">Installation Steps</h2>
-    <h3 id="method-1-automated-installation-script">Method 1: Automated Installation Script</h3>
+    <h3 id="method-1-automated-installation-script">Automated Installation Script</h3>
     <p>The easiest way to install UltimateServer is using the automated installation script:</p>
     <pre><code class="language-bash">bash &lt;(curl -s https://raw.githubusercontent.com/VoidbornGames/UltimateServer/refs/heads/main/%E2%80%8Einstall.sh%E2%80%8E)</code></pre>
     <p>This script will:</p>
@@ -27,58 +24,6 @@
         <li>Configure the server environment</li>
         <li>Set up the necessary directory structure</li>
         <li>Configure firewall rules for the required ports</li>
-    </ol>
-    <h3 id="method-2-manual-installation">Method 2: Manual Installation</h3>
-    <p>If you prefer to install manually:</p>
-    <ol>
-        <li>Clone the repository:
-            <pre><code class="language-bash">git clone https://github.com/VoidbornGames/UltimateServer.git
-cd UltimateServer</code></pre>
-        </li>
-        <li>Install .NET 8.0:
-            <pre><code class="language-bash"># For Ubuntu 22.04/24.04
-wget https://packages.microsoft.com/config/ubuntu/22.04/packages-microsoft-prod.deb -O packages-microsoft-prod.deb
-sudo dpkg -i packages-microsoft-prod.deb
-sudo apt-get update
-sudo apt-get install -y dotnet-sdk-8.0</code></pre>
-        </li>
-        <li>Install PHP 8.3:
-            <pre><code class="language-bash">sudo apt update
-sudo apt install php8.3-fpm php8.3-cli php8.3-mysql php8.3-curl php8.3-json</code></pre>
-        </li>
-        <li>Install Nginx:
-            <pre><code class="language-bash">sudo apt update
-sudo apt install nginx</code></pre>
-        </li>
-        <li>Configure Nginx for the dashboard:
-            <pre><code class="language-bash">sudo nano /etc/nginx/sites-available/ultimateserver</code></pre>
-            Add the following configuration:
-            <pre><code class="language-nginx">server {
-    listen 11002;
-    server_name localhost;
-    
-    location / {
-        proxy_pass http://localhost:11002;
-        proxy_http_version 1.1;
-        proxy_set_header Upgrade $http_upgrade;
-        proxy_set_header Connection keep-alive;
-        proxy_set_header Host $host;
-        proxy_cache_bypass $http_upgrade;
-        proxy_set_header X-Forwarded-For $proxy_add_x_forwarded_for;
-        proxy_set_header X-Forwarded-Proto $scheme;
-    }
-}</code></pre>
-            Enable the site:
-            <pre><code class="language-bash">sudo ln -s /etc/nginx/sites-available/ultimateserver /etc/nginx/sites-enabled/
-sudo nginx -t
-sudo systemctl restart nginx</code></pre>
-        </li>
-        <li>Open the required ports in your firewall:
-            <pre><code class="language-bash">sudo ufw allow 11001/tcp
-sudo ufw allow 11002
-sudo ufw allow 11003/udp
-sudo ufw allow 11004</code></pre>
-        </li>
     </ol>
     <h2 id="verification">Verification</h2>
     <p>Once the server is running, you can verify it's working correctly by:</p>
